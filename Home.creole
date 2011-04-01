@@ -1,4 +1,4 @@
-The CSL Locales repository houses the localization data for the [[http://citationstyles.org/|Citation Style Language]] (CSL). This data, which is used to localize citations and bibliographies generated with CSL styles, and consists of localized terms, date formats and grammar rules, is stored in language-specific files. Locale files are available in two formats: the CSL 1.0 format (stored in the default branch of the repository) and the older CSL 0.8.1 format (in the "v0.8" branch).
+The CSL Locales repository houses the localization data for the [[Citation Style Language|http://citationstyles.org/]] (CSL). This data, which is used to localize citations and bibliographies generated with CSL styles, and consists of localized terms, date formats and grammar rules, is stored in language-specific files. Locale files are available in two formats: the CSL 1.0 format (stored in the default branch of the repository) and the older CSL 0.8.1 format (in the "v0.8" branch).
 
 The translation status for the CSL 1.0 locale files is:
 
@@ -44,21 +44,21 @@ The translation status for the CSL 1.0 locale files is:
 |zh-CN|Chinese (Simplified)|not started|
 |zh-TW|Chinese (Traditional)|partial|
 
-Translations can be contributed via the [[http://forums.zotero.org|Zotero forums]] or by contacting [[http://bitbucket.org/rmzelle|me]] directly. If you would like to help out, please read the information below.
+Translations can be contributed via the [[Zotero forums|http://forums.zotero.org]] or by contacting [[me|http://bitbucket.org/rmzelle]] directly. If you would like to help out, please read the information below.
 
 == Translating locale files ==
 
-The file names of the locale files are in the format "locales-xx-XX.xml", with "xx-XX" indicating the [[http://en.wikipedia.org/wiki/IETF_language_tag|language tag]]. Locale files consist of XML, and can be edited with any text editor. If no file exists for your language of interest, you can use the US English "locales-en-US.xml" file as starting point.
+The file names of the locale files are in the format "locales-xx-XX.xml", with "xx-XX" indicating the [[language tag|http://en.wikipedia.org/wiki/IETF_language_tag]]. Locale files consist of XML, and can be edited with any text editor. If no file exists for your language of interest, you can use the US English "locales-en-US.xml" file as starting point.
 
-Before continuing, we recommend that you take a look at the description of the [[http://citationstyles.org/downloads/specification.html#locale-files-basic-structure|XML structure of the CSL locale files]] described in the CSL specification. 
+Before continuing, we recommend that you take a look at the description of the [[XML structure of the CSL locale files|http://citationstyles.org/downloads/specification.html#locale-files-basic-structure]] described in the CSL specification. 
 
 === Options ===
 
-The [[http://citationstyles.org/downloads/specification.html#locale-options|localized option]] //punctuation-in-quote// has been set to "false" for all locales other than US English (en-US).
+The [[localized option|http://citationstyles.org/downloads/specification.html#locale-options]] //punctuation-in-quote// has been set to "false" for all locales other than US English (en-US).
 
 === Dates ===
 
-Dates have already been localized based on the [[http://en.wikipedia.org/wiki/Date_format_by_country|localized date formats listed on Wikipedia]]. If you want to make changes, make sure to read the description of [[http://citationstyles.org/downloads/specification.html#localized-dates|localized dates]] in the CSL specification. Pay attention to the use of delimiters, so that dates also display correctly if they consist of only a year and month, or of only a year.
+Dates have already been localized based on the [[localized date formats listed on Wikipedia|http://en.wikipedia.org/wiki/Date_format_by_country]]. If you want to make changes, make sure to read the description of [[localized dates|http://citationstyles.org/downloads/specification.html#localized-dates]] in the CSL specification. Pay attention to the use of delimiters, so that dates also display correctly if they consist of only a year and month, or of only a year.
 
 === Terms ===
 
@@ -102,4 +102,4 @@ Verb forms (form="verb" or "verb-short") indicate that the term is a verb. Short
 
 ==== The use of periods ====
 
-In CSL 1.0, the //strip-periods// attribute (which strips periods from terms) replaces the //include-period// attribute (which in CSL 0.8.1 added a period at the end of a term). As a result, in CSL 1.0 locale files, periods should now be included for all abbreviated terms when applicable (see the discussion on [[http://citationstyles.org/downloads/upgrade-notes.html#stripping-periods|strip-periods]] in the CSL 1.0 Upgrade Notes for more information).
+In CSL 1.0, the //strip-periods// attribute (which strips periods from terms) replaces the //include-period// attribute (which in CSL 0.8.1 added a period at the end of a term). As a result, in CSL 1.0 locale files, periods should now be included for all abbreviated terms when applicable (see the discussion on [[strip-periods|http://citationstyles.org/downloads/upgrade-notes.html#stripping-periods]] in the CSL 1.0 Upgrade Notes for more information).
