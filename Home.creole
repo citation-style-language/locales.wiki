@@ -1,4 +1,4 @@
-The CSL Locales repository houses the localization data for the [[Citation Style Language|http://citationstyles.org/]] (CSL). This data, which is used to localize citations and bibliographies generated with CSL styles, and consists of localized terms, date formats and grammar rules, is stored in language-specific files. Locale files are available in two formats: the CSL 1.0 format (stored in the default branch of the repository) and the older CSL 0.8.1 format (in the "v0.8" branch).
+The CSL Locales repository houses the localization data for the [[Citation Style Language|http://citationstyles.org/]] (CSL). This data, which is used to localize citations and bibliographies generated with CSL styles, and consists of localized terms, date formats and grammar rules, is stored in language-specific files. Locale files are available in two formats: the CSL 1.0 format (stored in the default branch of the repository) and the older CSL 0.8.1 format (in the "b0.8" branch).
 
 The translation status for the CSL 1.0 locale files is:
 
