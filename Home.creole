@@ -44,7 +44,7 @@ The translation status for the CSL 1.0 locale files is:
 |zh-CN|Chinese (Simplified)|not started|
 |zh-TW|Chinese (Traditional)|partial|
 
-Translations can be contributed via the [[Zotero forums|http://forums.zotero.org]] or by contacting [[me|http://bitbucket.org/rmzelle]] directly. If you would like to help out, please read the information below.
+Translations can be contributed via the [[Zotero forums|http://forums.zotero.org]] or by contacting [[me|https://github.com/rmzelle]] directly. If you would like to help out, please read the information below.
 
 == Translating locale files ==
 
@@ -64,17 +64,14 @@ Dates have already been localized based on the [[localized date formats listed o
 
 Translating terms is relatively straightforward. Take for example the "month-01"-term:
 {{{
-#!xml
 <term name="month-01">January</term>
 }}}
 The name of this term is "month-01", and the text inside the term-element ("January") represents the English translation. For the Dutch CSL locale, this line is changed to:
 {{{
-#!xml
 <term name="month-01">januari</term>
 }}}
 Some terms are more complex. In some cases, singular and plural versions exist:
 {{{
-#!xml
 <term name="editor">
    <single>editor</single>
    <multiple>editors</multiple>
@@ -82,7 +79,6 @@ Some terms are more complex. In some cases, singular and plural versions exist:
 }}}
 In other cases, terms exist in specific forms. E.g. the editor term occurs multiple times:
 {{{
-#!xml
 <term name="editor">
    <single>editor</single>
    <multiple>editors</multiple>
