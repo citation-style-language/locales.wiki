@@ -31,7 +31,7 @@ The translation status for the CSL 1.0 locale files is:
 |pl-PL|Polish|partial|
 |pt-BR|Portuguese (Brazil)|partial|
 |pt-PT|Portuguese (Portugal)|partial|
-|ro-RO|Romanian|partial|
+|ro-RO|Romanian|complete|
 |ru-RU|Russian|complete|
 |sk-SK|Slovak|partial|
 |sl-SI|Slovenian|partial|
