@@ -13,6 +13,7 @@ The translation status for the CSL 1.0 locale files is:
 |de-CH|German (Switzerland)|partial|
 |de-DE|German|partial|
 |el-GR|Greek|complete|
+|en-GB|British English|complete|
 |en-US|US English|complete|
 |es-ES|Spanish|partial|
 |et-ET|Estonian|complete|
