@@ -9,9 +9,9 @@ The translation status for the CSL 1.0 locale files is:
 |ca-AD|Catalan|not started|
 |cs-CZ|Czech|partial|
 |da-DK|Danish|complete|
-|de-AT|German (Austria)|partial|
-|de-CH|German (Switzerland)|partial|
-|de-DE|German|partial|
+|de-AT|German (Austria)|copied from de-DE|
+|de-CH|German (Switzerland)|copied from de-DE|
+|de-DE|German|complete|
 |el-GR|Greek|complete|
 |en-GB|British English|complete|
 |en-US|US English|complete|
