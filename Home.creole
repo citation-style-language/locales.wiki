@@ -7,7 +7,7 @@ The translation status for the CSL 1.0 locale files is:
 |ar-AR|Arabic|complete|
 |bg-BG|Bulgarian|partial|
 |ca-AD|Catalan|not started|
-|cs-CZ|Czech|partial|
+|cs-CZ|Czech|complete|
 |da-DK|Danish|complete|
 |de-AT|German (Austria)|copied from de-DE|
 |de-CH|German (Switzerland)|copied from de-DE|
