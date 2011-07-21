@@ -29,7 +29,7 @@ The translation status for the CSL 1.0 locale files is:
 |nb-NO|Norwegian (Bokmål)|complete|
 |nl-NL|Dutch|complete|
 |nn-NO|Norwegian (Nynorsk)|complete|
-|pl-PL|Polish|partial|
+|pl-PL|Polish|complete|
 |pt-BR|Portuguese (Brazil)|complete|
 |pt-PT|Portuguese (Portugal)|partial|
 |ro-RO|Romanian|complete|
