@@ -100,4 +100,4 @@ Verb forms (form="verb" or "verb-short") indicate that the term is a verb. Short
 
 ==== The use of periods ====
 
-In CSL 1.0, the //strip-periods// attribute (which strips periods from terms) replaces the //include-period// attribute (which in CSL 0.8.1 added a period at the end of a term). As a result, in CSL 1.0 locale files, periods should now be included for all abbreviated terms when applicable (see the discussion on [[strip-periods|http://citationstyles.org/downloads/upgrade-notes.html#stripping-periods]] in the CSL 1.0 Upgrade Notes for more information).
+In CSL 1.0 styles, periods can be easily removed from terms with the //strip-periods// attribute. Because of this, abbreviated terms in the locale files should include periods, if applicable (e.g. ```<term name="et-al">et al.</term>``` instead of ```<term name="et-al">et al</term>```).
