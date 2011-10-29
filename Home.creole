@@ -1,6 +1,6 @@
-The CSL Locales repository houses the localization data for the [[Citation Style Language|http://citationstyles.org/]] (CSL). This data, which is used to localize citations and bibliographies generated with CSL styles, and consists of localized terms, date formats and grammar rules, is stored in language-specific files. Locale files are available in two formats: the CSL 1.0 format (stored in the default branch of the repository) and the older CSL 0.8.1 format (in the "b0.8" branch).
+This is the official repository for [[Citation Style Language|http://citationstyles.org/]] (CSL) locale files. These files are used to localize citations and bibliographies generated with CSL styles, and consist of localized terms, date formats and grammar rules.
 
-The translation status for the CSL 1.0 locale files is:
+The translation status of the CSL 1.0 locale files is:
 
 |=Locale code|=Locale|=Progress|
 |af-ZA|Afrikaans (South Africa)|partial|
@@ -46,9 +46,7 @@ The translation status for the CSL 1.0 locale files is:
 |zh-CN|Chinese (Simplified)|not started|
 |zh-TW|Chinese (Traditional)|partial|
 
-Translations can be contributed via the [[Zotero forums|http://forums.zotero.org]] or by contacting [[me|https://github.com/rmzelle]] directly. If you would like to help out, please read the information below.
-
-== Translating locale files ==
+== Instructions for Translating Locale Files ==
 
 The file names of the locale files are in the format "locales-xx-XX.xml", with "xx-XX" indicating the [[language tag|http://en.wikipedia.org/wiki/IETF_language_tag]]. Locale files consist of XML, and can be edited with any text editor. If no file exists for your language of interest, you can use the US English "locales-en-US.xml" file as starting point.
 
@@ -98,6 +96,11 @@ In other cases, terms exist in specific forms. E.g. the editor term occurs multi
 
 Verb forms (form="verb" or "verb-short") indicate that the term is a verb. Short forms (form="short" or "verb-short") indicate that the term is abbreviated.
 
-==== The use of periods ====
+==== The Use of Periods ====
 
 In CSL 1.0 styles, periods can be easily removed from terms with the //strip-periods// attribute. Because of this, abbreviated terms in the locale files should include periods, if applicable (e.g. {{{<term name="et-al">et al.</term>}}} instead of {{{<term name="et-al">et al</term>}}}).
+
+== Submitting Locales ==
+
+To submit new or modified locale files, please follow the instructions for [[submitting styles|
+https://github.com/citation-style-language/styles/wiki/Submitting-Styles]] (locale files can also be validated against the CSL schema).
