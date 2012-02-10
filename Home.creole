@@ -40,7 +40,7 @@ The translation status of the CSL 1.0 locale files is:
 |sl-SI|Slovenian|partial|
 |sr-RS|Serbian|partial|
 |sv-SE|Swedish|partial|
-|th-TH|Thai|not started|
+|th-TH|Thai|complete|
 |tr-TR|Turkish|partial|
 |uk-UA|Ukrainian|partial|
 |vi-VN|Vietnamese|partial|
