@@ -31,6 +31,7 @@ The translation status of the CSL 1.0 locale files is:
 |ja-JP|Japanese|partial|
 |km-KH|Khmer (Cambodian)|partial|
 |ko-KR|Korean|partial|
+|lt-LT|Lithuanian|complete|
 |mn-MN|Mongolian|not started|
 |nb-NO|Norwegian (Bokmål)|complete|
 |nl-NL|Dutch|complete|
