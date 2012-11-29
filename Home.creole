@@ -25,6 +25,7 @@ The translation status of the CSL 1.0 locale files is:
 |fr-FR|French (France)|complete|
 |fr-CA|French (Canada)|complete|
 |he-IL|Hebrew|partial|
+|hr-HR|Croatian|complete|
 |hu-HU|Hungarian|partial|
 |is-IS|Icelandic (Iceland)|complete|
 |it-IT|Italian|complete|
