@@ -17,6 +17,7 @@ The translation status of the CSL 1.0 locale files is:
 |el-GR|Greek|complete|
 |en-GB|British English|complete|
 |en-US|US English|complete|
+|es-CL|Spanish (Chile)|complete|
 |es-ES|Spanish|complete|
 |et-ET|Estonian|complete|
 |eu|Basque|complete|
