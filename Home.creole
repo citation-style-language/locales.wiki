@@ -52,5 +52,5 @@ The translation status of the CSL 1.0 locale files is:
 |tr-TR|Turkish|complete|
 |uk-UA|Ukrainian|partial|
 |vi-VN|Vietnamese|partial|
-|zh-CN|Chinese (Simplified)|not started|
-|zh-TW|Chinese (Traditional)|partial|
+|zh-CN|Chinese (Simplified)|complete|
+|zh-TW|Chinese (Traditional)|complete|
