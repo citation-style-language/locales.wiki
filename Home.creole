@@ -45,7 +45,7 @@ The translation status of the CSL 1.0 locale files is:
 |ro-RO|Romanian|complete|
 |ru-RU|Russian|complete|
 |sk-SK|Slovak|partial|
-|sl-SI|Slovenian|partial|
+|sl-SI|Slovenian|complete|
 |sr-RS|Serbian|partial|
 |sv-SE|Swedish|complete|
 |th-TH|Thai|complete|
