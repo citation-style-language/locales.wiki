@@ -29,6 +29,7 @@ The translation status of the CSL 1.0 locale files is:
 |he-IL|Hebrew|complete|
 |hr-HR|Croatian|complete|
 |hu-HU|Hungarian|complete|
+|id-ID|Indonesian|partial|
 |is-IS|Icelandic (Iceland)|complete|
 |it-IT|Italian|complete|
 |ja-JP|Japanese|partial|
