@@ -1,6 +1,6 @@
 This is the official repository for [[Citation Style Language|http://citationstyles.org/]] (CSL) locale files. These files are used to localize citations and bibliographies generated with CSL styles, and consist of localized terms, date formats and grammar rules.
 
-See [[Translating CSL 1.0.1 Locale Files|http://citation-style-language.readthedocs.org/en/latest/translating-locale-files.html]] for more information on how to localize a locale file.
+See [[Guide to Translating CSL Locale Files|http://docs.citationstyles.org/en/stable/translating-locale-files.html]] for more information on how to localize a locale file.
 
 The translation status of the CSL 1.0 locale files is:
 
