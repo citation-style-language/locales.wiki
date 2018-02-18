@@ -7,7 +7,7 @@ The translation status of the CSL 1.0 locale files is:
 |=Locale code|=Locale|=Progress|
 |af-ZA|Afrikaans (South Africa)|partial|
 |ar-AR|Arabic|complete|
-|bg-BG|Bulgarian|partial|
+|bg-BG|Bulgarian|complete|
 |ca-AD|Catalan|complete|
 |cs-CZ|Czech|complete|
 |da-DK|Danish|complete|
