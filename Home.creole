@@ -41,6 +41,7 @@ The translation status of the CSL 1.0 locale files is:
 |nb-NO|Norwegian (Bokmål)|complete|
 |nl-NL|Dutch|complete|
 |nn-NO|Norwegian (Nynorsk)|complete|
+|pa-PK|Punjabi (Shahmukhi)|complete|
 |pl-PL|Polish|complete|
 |pt-BR|Portuguese (Brazil)|complete|
 |pt-PT|Portuguese (Portugal)|partial|
