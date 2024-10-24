@@ -23,7 +23,7 @@ The translation status of the CSL 1.0 locale files is:
 |et-ET|Estonian|complete|
 |eu|Basque|complete|
 |fa-IR|Persian|complete|
-|fi-FI|Finnish|complete|
+|fi-FI|Finnish|partial|
 |fr-FR|French (France)|complete|
 |fr-CA|French (Canada)|complete|
 |he-IL|Hebrew|complete|
