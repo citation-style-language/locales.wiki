@@ -34,7 +34,9 @@ Some terms are more complex. In some cases, singular and plural versions exist:
 
 .. sourcecode:: xml
 
-    <term name="editor">
+    <term name="editor
+![IMG_1255_Original](https://github.com/user-attachments/assets/2489b30d-2bed-4eb4-b02a-332e68bc184b)
+">
       <single>editor</single>
       <multiple>editors</multiple>
     </term>
