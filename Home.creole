@@ -5,7 +5,7 @@ See [[Guide to Translating CSL Locale Files|http://docs.citationstyles.org/en/st
 The translation status of the CSL 1.0 locale files is:
 
 |=Locale code|=Locale|=Progress|
-|af-ZA|Afrikaans (South Africa)|partial|
+| en-US|US English|complete |(No)|partial|
 |ar|Arabic|complete|
 |bg-BG|Bulgarian|complete|
 |ca-AD|Catalan|complete|
